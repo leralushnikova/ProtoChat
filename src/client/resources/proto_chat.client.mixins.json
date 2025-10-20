@@ -1,0 +1,11 @@
+{
+	"required": true,
+	"package": "com.proto_chat.mixin.client",
+	"compatibilityLevel": "JAVA_21",
+	"client": [
+		"ProtoChatClientMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}
