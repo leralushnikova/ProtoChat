@@ -1,0 +1,40 @@
+{
+	"schemaVersion": 1,
+	"id": "proto_chat",
+	"version": "${version}",
+	"name": "Proto Chat",
+	"description": "Данная функция позволяет игроку открывать на экране простое окно с полем для ввода текста и кнопкой отправки. Игрок может ввести текстовое сообщение и отправить его на сервер. Отправленное сообщение вместе с уникальным идентификатором игрока сохраняется на сервере для дальнейшего использования или просмотра.",
+	"authors": [
+		"Lushnikova Valeriya"
+	],
+	"contact": {
+		"sources": "УКАЖИ СВОЮ ССЫЛКУ НА GIT-HUB"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/proto_chat/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.proto_chat.ProtoChatMod"
+		],
+		"client": [
+			"com.proto_chat.ProtoChatModClient"
+		]
+	},
+	"mixins": [
+		"proto_chat.mixins.json",
+		{
+			"config": "proto_chat.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.17.2",
+		"minecraft": "~1.21.8",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
